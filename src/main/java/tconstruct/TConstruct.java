@@ -56,6 +56,7 @@ import tconstruct.mechworks.TinkerMechworks;
 import tconstruct.mechworks.landmine.behavior.Behavior;
 import tconstruct.mechworks.landmine.behavior.stackCombo.SpecialStackHandler;
 import tconstruct.plugins.TinkerThaumcraft;
+import tconstruct.plugins.chisel.TinkerChisel;
 import tconstruct.plugins.fmp.TinkerFMP;
 import tconstruct.plugins.gears.TinkerGears;
 import tconstruct.plugins.ic2.TinkerIC2;
@@ -178,6 +179,7 @@ public class TConstruct {
         pulsar.registerPulse(new TinkerMFR());
         pulsar.registerPulse(new TinkerTE4());
         pulsar.registerPulse(new TinkersThermalFoundation());
+        pulsar.registerPulse(new TinkerChisel());
         pulsar.registerPulse(new TinkerFMP());
         pulsar.registerPulse(new TinkerUBC());
         pulsar.registerPulse(new TinkerGears());

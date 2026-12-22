@@ -1996,3 +1996,6 @@ toolpart.material.steel=Стальной
 toolpart.material.stone=Каменный
 toolpart.material.thaumium=Таумический
 toolpart.material.wood=Деревянный
+
+modifier.toolstation.ChiselCarving=Резьба Chisel
+modifier.tooltip.ChiselCarving=Резьба Chisel — ЛКМ вперёд, Shift + ЛКМ назад, Shift + ПКМ меню

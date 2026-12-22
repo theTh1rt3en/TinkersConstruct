@@ -16,6 +16,7 @@ import tconstruct.TConstruct;
 import tconstruct.library.crafting.Detailing.DetailInput;
 import tconstruct.library.tools.AbilityHelper;
 import tconstruct.library.tools.ToolCore;
+import tconstruct.plugins.chisel.TinkerChisel;
 import tconstruct.tools.TinkerTools;
 
 public class Chisel extends ToolCore {
@@ -72,6 +73,7 @@ public class Chisel extends ToolCore {
             if (random.nextInt(10) < 10 - reinforced) {
                 AbilityHelper.damageTool(stack, 1, null, false);
             }
+            TinkerChisel.onDetail(stack, player);
         }
         world.playAuxSFX(2001, x, y, z, Block.getIdFromBlock(block) + (meta << 12));
         return true;

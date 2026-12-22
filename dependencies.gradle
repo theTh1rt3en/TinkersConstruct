@@ -1,6 +1,7 @@
 // Add your dependencies here
 
 dependencies {
+    compileOnly("com.github.GTNewHorizons:Chisel:2.17.39-GTNH-carving-local:api") { transitive = false }
     compileOnlyApi('com.github.GTNewHorizons:Angelica:2.2.35:api')
     api("com.github.GTNewHorizons:Mantle:0.5.4:dev")
     api("com.github.GTNewHorizons:ForgeMultipart:1.7.18:dev")

@@ -3,6 +3,7 @@ package tconstruct.library;
 import net.minecraft.block.Block;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityLivingBase;
+import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.world.World;
@@ -27,6 +28,12 @@ public class ActiveToolMod {
 
     public void afterBlockBreak(ToolCore tool, ItemStack stack, Block block, int x, int y, int z,
             EntityLivingBase entity) {}
+
+    /**
+     * Called on the server after each successful carving use, including the block that breaks the tool. The final block
+     * ends the current operation even when only part of the batch could be processed.
+     */
+    public void afterChisel(ItemStack stack, EntityPlayer player, boolean automated, boolean lastInBatch) {}
 
     /* Attacking */
 

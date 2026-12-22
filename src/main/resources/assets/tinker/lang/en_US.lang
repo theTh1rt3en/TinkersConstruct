@@ -1204,3 +1204,6 @@ baubletype.any=Equippable in a §aRing§7 slot
 slot.heartcanister_red=Red Heart Canister
 slot.heartcanister_yellow=Yellow Heart Canister
 slot.heartcanister_green=Green Heart Canister
+
+modifier.toolstation.ChiselCarving=Chisel Carving
+modifier.tooltip.ChiselCarving=Chisel Carving - LMB next, Sneak + LMB previous, Sneak + RMB menu
