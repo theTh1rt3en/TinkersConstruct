@@ -21,6 +21,11 @@ final class ChiselCarving extends CarvingTool {
     }
 
     @Override
+    public boolean storesInput() {
+        return true;
+    }
+
+    @Override
     public boolean isUsable(ItemStack stack) {
         if (!TinkerChisel.isChisel(stack)) return false;
         NBTTagCompound tags = stack.getTagCompound().getCompoundTag("InfiTool");

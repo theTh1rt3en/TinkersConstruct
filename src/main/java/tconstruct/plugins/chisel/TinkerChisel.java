@@ -5,6 +5,8 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraftforge.common.MinecraftForge;
 
+import com.cricketcraft.chisel.api.carving.CarvingUtils;
+
 import cpw.mods.fml.common.FMLCommonHandler;
 import cpw.mods.fml.common.event.FMLPostInitializationEvent;
 import cpw.mods.fml.common.registry.GameRegistry;
@@ -46,6 +48,14 @@ public class TinkerChisel {
                 && tool.stackSize == 1
                 && tool.hasTagCompound()
                 && tool.getTagCompound().hasKey("InfiTool", 10);
+    }
+
+    public static ItemStack getStoredBlock(ItemStack tool) {
+        if (details == null || !isChisel(tool)
+                || !tool.getTagCompound().hasKey("chiselTarget", 10)
+                || !tool.getTagCompound().getCompoundTag("InfiTool").getBoolean(KEY))
+            return null;
+        return CarvingUtils.getChiselTarget(tool);
     }
 
     static void notifyUse(ItemStack tool, EntityPlayer player, boolean automated, boolean lastInBatch) {

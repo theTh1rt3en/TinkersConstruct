@@ -32,6 +32,7 @@ import cpw.mods.fml.client.registry.RenderingRegistry;
 import cpw.mods.fml.common.eventhandler.SubscribeEvent;
 import mantle.client.MProxyClient;
 import mantle.lib.client.MantleClientRegistry;
+import tconstruct.client.ChiselRenderer;
 import tconstruct.client.FlexibleToolRenderer;
 import tconstruct.client.entity.projectile.LaunchedItemRender;
 import tconstruct.client.pages.MaterialPage;
@@ -109,7 +110,7 @@ public class ToolProxyClient extends ToolProxyCommon {
         MinecraftForgeClient.registerItemRenderer(TinkerTools.broadsword, renderer);
         MinecraftForgeClient.registerItemRenderer(TinkerTools.battleaxe, renderer);
         MinecraftForgeClient.registerItemRenderer(TinkerTools.battlesign, renderer);
-        MinecraftForgeClient.registerItemRenderer(TinkerTools.chisel, renderer);
+        MinecraftForgeClient.registerItemRenderer(TinkerTools.chisel, new ChiselRenderer());
         MinecraftForgeClient.registerItemRenderer(TinkerTools.cleaver, renderer);
         MinecraftForgeClient.registerItemRenderer(TinkerTools.cutlass, renderer);
         MinecraftForgeClient.registerItemRenderer(TinkerTools.excavator, renderer);
